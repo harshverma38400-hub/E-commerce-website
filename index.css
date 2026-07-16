@@ -1,0 +1,59 @@
+*{
+
+ margin: 0;
+ padding: 0;
+
+}
+body{
+    font-family: "Roboto Mono", monospace;
+}
+
+.header{
+    background-color: rgb(252, 250, 250);
+    
+    .container{
+   max-width: 1500px;
+   margin: auto;
+   padding: 0px 25px;
+            
+      
+    
+    .navbar{
+        display: flex;
+         align-items: center;
+         padding: 25px;
+         justify-content: flex-end;
+         gap: 20PX;
+
+    }
+    .headercontant{
+
+        margin-top: 80px;
+        display: flex;
+        align-items: center;
+      
+        .heraderheading {
+            flex: 1; /* its takes full weidth but aga bara brr m kuch h to Aapna hisab n lele ga*/
+
+            h1{
+                font-size: 40px;
+                 line-height: 52px;/*Har line ke beech zyada space aa jayega */
+                    margin-bottom: 25px;
+                    
+                }
+               
+                img{
+                    
+                    width: 80%;
+                    padding: 20px 0px;
+                    
+                }
+            
+
+        }
+    }
+
+}
+
+}
+

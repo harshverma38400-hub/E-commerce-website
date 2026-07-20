@@ -57,3 +57,52 @@ body{
 
 }
 
+.categories{
+
+    margin: 70px 0px;
+  
+
+    .photocontainer{
+        width: 1080px;
+        margin: auto;
+         padding-left: 20px;
+       padding-right: 20px ;
+       gap: 20px;
+       display: flex;
+       flex-wrap: wrap;
+       
+       .img{
+        flex-basis: 20%;  /* Har box ki starting width 200px se shuru karo.*/
+        min-width: 250px;
+       }
+       #img{
+        max-width:  371px;
+        height: 400px;
+       }
+
+       
+    }
+
+    
+}
+
+.featureproduct{
+    
+    width: 1080px;
+    margin: auto;
+     padding-left: 20px;
+   padding-right: 20px ;
+   display: flex;
+   flex-direction: column;
+   
+   
+   h2{
+    color: bisque;
+    margin-bottom: 20px;
+    line-height: 60px;
+    text-align: center;
+
+   }
+  
+   
+}
